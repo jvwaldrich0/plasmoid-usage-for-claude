@@ -1,0 +1,21 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Id": "lu.waldrich.usageforclaude",
+        "Name": "Usage for Claude",
+        "Description": "Usage limits of your Claude Code accounts, in the panel",
+        "Icon": "speedometer",
+        "Category": "System Information",
+        "Authors": [
+            {
+                "Name": "Joao V. Waldrich",
+                "Email": "contact@waldrich.lu"
+            }
+        ],
+        "Version": "1.1.0",
+        "License": "GPL-3.0-or-later",
+        "Website": "https://github.com/jvwaldrich0/plasmoid-usage-for-claude",
+        "BugReportUrl": "https://github.com/jvwaldrich0/plasmoid-usage-for-claude/issues"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

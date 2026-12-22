@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0 http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+  <group name="General">
+    <!-- BCP 47 code from Translations.js; empty = system default -->
+    <entry name="language" type="String"><default></default></entry>
+    <!-- both | session | weekly | highest -->
+    <entry name="metric" type="String"><default>both</default></entry>
+    <!-- one of CHARTS in Usage.js, or number -->
+    <entry name="chartStyle" type="String"><default>bar</default></entry>
+    <!-- the same, except number -->
+    <entry name="popupStyle" type="String"><default>bar</default></entry>
+    <entry name="stacked" type="Bool"><default>false</default></entry>
+    <entry name="showRemaining" type="Bool"><default>false</default></entry>
+    <entry name="showIcon" type="Bool"><default>true</default></entry>
+    <!-- theme | palette | usage | other -->
+    <entry name="iconStyle" type="String"><default>palette</default></entry>
+    <entry name="iconSize" type="Int"><default>0</default><min>0</min><max>128</max></entry>
+    <entry name="iconName" type="String"><default></default></entry>
+    <entry name="showAccountName" type="Bool"><default>true</default></entry>
+    <entry name="nameOnTop" type="Bool"><default>false</default></entry>
+    <entry name="showMetricName" type="Bool"><default>false</default></entry>
+    <entry name="showPercent" type="Bool"><default>true</default></entry>
+    <entry name="barWidth" type="Int"><default>60</default><min>16</min><max>400</max></entry>
+    <entry name="barHeight" type="Int"><default>6</default><min>2</min><max>40</max></entry>
+    <entry name="barRadius" type="Int"><default>3</default><min>0</min><max>20</max></entry>
+    <entry name="fontSize" type="Int"><default>0</default><min>0</min><max>32</max></entry>
+    <entry name="chartSize" type="Int"><default>0</default><min>0</min><max>128</max></entry>
+    <entry name="segmentCount" type="Int"><default>10</default><min>3</min><max>40</max></entry>
+    <entry name="accountSpacing" type="Int"><default>10</default><min>0</min><max>80</max></entry>
+    <entry name="trackOpacity" type="Int"><default>20</default><min>0</min><max>100</max></entry>
+    <entry name="boldText" type="Bool"><default>false</default></entry>
+    <entry name="showReset" type="Bool"><default>false</default></entry>
+    <entry name="paceMarker" type="Bool"><default>false</default></entry>
+    <entry name="oneAtATime" type="Bool"><default>false</default></entry>
+    <entry name="animations" type="Bool"><default>true</default></entry>
+    <entry name="pulse" type="Bool"><default>false</default></entry>
+    <entry name="showHistory" type="Bool"><default>true</default></entry>
+    <!-- manual | highest -->
+    <entry name="sortOrder" type="String"><default>manual</default></entry>
+    <entry name="notifyWarning" type="Bool"><default>false</default></entry>
+    <entry name="notifyCritical" type="Bool"><default>true</default></entry>
+    <entry name="notifyReset" type="Bool"><default>false</default></entry>
+    <!-- usage | gradient | account -->
+    <entry name="colorMode" type="String"><default>usage</default></entry>
+    <entry name="useThemeColors" type="Bool"><default>false</default></entry>
+    <entry name="normalColor" type="String"><default>#D97757</default></entry>
+    <entry name="warningColor" type="String"><default>#E5A50A</default></entry>
+    <entry name="criticalColor" type="String"><default>#E01B24</default></entry>
+    <entry name="warningAt" type="Int"><default>75</default><min>1</min><max>100</max></entry>
+    <entry name="criticalAt" type="Int"><default>90</default><min>1</min><max>100</max></entry>
+    <entry name="refreshMinutes" type="Int"><default>5</default><min>1</min><max>120</max></entry>
+    <entry name="showEmail" type="Bool"><default>true</default></entry>
+    <!-- JSON: { "<account id>": { "alias": "", "color": "", "order": 0, "panel": true, "popup": true } } -->
+    <entry name="accountPrefs" type="String"><default>{}</default></entry>
+    <entry name="extraDirs" type="StringList"><default></default></entry>
+  </group>
+</kcfg>
